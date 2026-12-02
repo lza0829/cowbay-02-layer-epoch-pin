@@ -1,0 +1,79 @@
+:root {
+  --纸: #eef2f6;
+  --墨: #1c2430;
+  --次: #5a6678;
+  --线: #c9d3df;
+  --锈: #c45c26;
+  --锈浅: #f3e0d4;
+  --牌: #1e2936;
+  --白: #fbfcfe;
+  --亮: #243447;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Outfit, "Segoe UI", sans-serif;
+  color: var(--墨);
+  background:
+    radial-gradient(900px 420px at 8% -10%, #dfe8f2 0%, transparent 55%),
+    radial-gradient(700px 380px at 100% 0%, #f0ddd2 0%, transparent 50%),
+    var(--纸);
+}
+.壳 { min-height: 100vh; }
+.顶栏 {
+  background: linear-gradient(180deg, #1e2936 0%, #243447 100%);
+  color: #f4f7fb;
+  padding: 28px 28px 18px;
+  position: relative;
+  overflow: hidden;
+}
+.顶内 { max-width: 1100px; margin: 0 auto; position: relative; z-index: 1; }
+.牌英 { letter-spacing: 0.14em; text-transform: uppercase; font-size: 12px; opacity: 0.72; }
+.牌名 {
+  margin: 6px 0 8px;
+  font-size: clamp(40px, 6vw, 64px);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+.牌骨 { margin: 0; max-width: 52rem; color: #c9d6e6; line-height: 1.55; }
+.牌脚 { margin-top: 14px; font-size: 12px; color: var(--锈浅); letter-spacing: 0.12em; }
+.层纹 {
+  position: absolute; right: -40px; top: 10px; width: 280px; height: 160px;
+  background:
+    linear-gradient(135deg, transparent 40%, rgba(196,92,38,0.35) 40% 48%, transparent 48%),
+    linear-gradient(135deg, transparent 55%, rgba(196,92,38,0.22) 55% 62%, transparent 62%),
+    linear-gradient(135deg, transparent 70%, rgba(196,92,38,0.14) 70% 76%, transparent 76%);
+  pointer-events: none;
+}
+.横导 { background: var(--白); border-bottom: 1px solid var(--线); }
+.导内 {
+  max-width: 1100px; margin: 0 auto; display: flex; gap: 4px; padding: 0 16px; overflow-x: auto;
+}
+.导内 a {
+  color: var(--次); text-decoration: none; padding: 14px 12px; border-bottom: 2px solid transparent;
+  white-space: nowrap; font-weight: 600; font-size: 14px;
+}
+.导内 a.亮 { color: var(--锈); border-bottom-color: var(--锈); }
+.主 { max-width: 1100px; margin: 0 auto; padding: 22px 20px 48px; }
+.卡 {
+  background: var(--白); border: 1px solid var(--线); border-radius: 10px; padding: 18px 18px 14px;
+  box-shadow: 0 10px 30px rgba(28, 36, 48, 0.04);
+}
+.卡 h2 { margin: 0 0 8px; font-size: 20px; }
+.卡 p { margin: 0 0 14px; color: var(--次); line-height: 1.5; }
+.钮行 { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+button {
+  font: inherit; border: 1px solid var(--线); background: #fff; color: var(--墨);
+  border-radius: 8px; padding: 8px 12px; cursor: pointer; font-weight: 600;
+}
+button.主 { background: var(--锈); border-color: var(--锈); color: #fff; }
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+.格 { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; margin-bottom: 12px; }
+.格 .项 { background: #f5f8fb; border: 1px solid var(--线); border-radius: 8px; padding: 10px 12px; }
+.格 .项 b { display: block; font-size: 22px; margin-top: 4px; }
+.表壳 { overflow: auto; border: 1px solid var(--线); border-radius: 8px; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th, td { padding: 9px 10px; border-bottom: 1px solid var(--线); text-align: left; }
+th { background: #f3f6fa; color: var(--次); font-weight: 600; }
+.空 { color: var(--次); }
+.错 { color: #a33; white-space: pre-wrap; }

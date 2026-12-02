@@ -1,0 +1,17 @@
+name: cowbay
+services:
+  backend:
+    build: ./backend
+    ports: ["12600:12600"]
+    volumes:
+      - cowbay_data:/data
+      - ./fixtures:/fixtures:ro
+    environment:
+      数据目录: /data
+      预置目录: /fixtures
+  frontend:
+    build: ./frontend
+    ports: ["7600:80"]
+    depends_on: [backend]
+volumes:
+  cowbay_data:
