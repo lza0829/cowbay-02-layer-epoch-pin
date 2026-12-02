@@ -1,0 +1,13 @@
+
+> cowbay-web@0.1.0 build
+> vite build
+
+vite v5.4.21 building for production...
+transforming...
+✓ 44 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.66 kB │ gzip:  0.38 kB
+dist/assets/index-Dx3xXgmX.css    6.19 kB │ gzip:  2.25 kB
+dist/assets/index-B0gq91_d.js   181.73 kB │ gzip: 59.40 kB
+✓ built in 12.48s

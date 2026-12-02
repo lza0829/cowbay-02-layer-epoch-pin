@@ -77,3 +77,103 @@ th, td { padding: 9px 10px; border-bottom: 1px solid var(--线); text-align: lef
 th { background: #f3f6fa; color: var(--次); font-weight: 600; }
 .空 { color: var(--次); }
 .错 { color: #a33; white-space: pre-wrap; }
+
+/* ===== 层叠世代钉 控制台 ===== */
+.世代卡 { max-width: 1180px; }
+.大错 {
+  background: #fbecec; border: 1px solid #e2b4b4; border-radius: 8px;
+  padding: 10px 12px; font-weight: 700; margin-bottom: 12px;
+}
+.提示 {
+  background: #eaf4ec; border: 1px solid #b9dcc2; color: #25603a;
+  border-radius: 8px; padding: 10px 12px; font-weight: 600; margin-bottom: 12px;
+}
+.卷选 {
+  display: inline-flex; align-items: center; gap: 6px; font-weight: 700;
+  font-size: 13px; color: var(--次);
+}
+.卷选 select {
+  font: inherit; padding: 8px 10px; border: 1px solid var(--线); border-radius: 8px;
+  background: #fff; color: var(--墨); font-weight: 600;
+}
+.联调步 {
+  background: #f5f8fb; border-left: 4px solid var(--锈); border-radius: 6px;
+  padding: 10px 12px; font-size: 13px; line-height: 1.7; color: #3a4657; margin-bottom: 14px;
+}
+.联调步 code, .票 {
+  font-family: "SFMono-Regular", Consolas, "Courier New", monospace;
+  background: #eef2f7; border-radius: 4px; padding: 1px 5px; font-size: 12px;
+}
+.审计框 {
+  border: 1px solid var(--线); border-radius: 10px; padding: 12px 14px;
+  margin-bottom: 14px; background: #fcfdfe;
+}
+.审计框 h3 { margin: 0 0 6px; font-size: 15px; }
+.审计框 p { margin: 0 0 8px; font-size: 13px; }
+.审计条 { display: flex; flex-wrap: wrap; gap: 8px; }
+.审计chip {
+  display: inline-flex; align-items: center; gap: 8px; border-radius: 999px;
+  padding: 6px 12px; font-size: 13px; border: 1px solid var(--线); background: #fff;
+}
+.审计chip.停 { background: var(--锈浅); border-color: #e0b39a; color: #8a3d17; }
+.审计chip .层见号 { font-weight: 400; opacity: 0.85; }
+.表题 { font-size: 15px; margin: 18px 0 8px; }
+.世代表壳 { max-height: 520px; }
+.世代表 { min-width: 980px; }
+.世代表 tbody tr { cursor: pointer; }
+.世代表 tbody tr:hover { background: #f3f7fc; }
+.世代表 tbody tr.选中 { background: #eaf1fb; box-shadow: inset 3px 0 0 var(--锈); }
+.世代表 tbody tr.错行 { background: #fdf3f3; }
+.世代表 th.只读头 { text-align: center; white-space: nowrap; }
+.世代表 th.只读头 small { font-weight: 500; color: #8a96a8; }
+.只读格 { text-align: center; background: #f8fafc; }
+.飞行代格 b { font-size: 17px; }
+.旁注格 { font-size: 12px; color: #44506a; white-space: nowrap; }
+.快照格 { font-weight: 700; white-space: nowrap; }
+.摘要格 {
+  font-family: "SFMono-Regular", Consolas, "Courier New", monospace;
+  font-size: 12px; word-break: break-all; min-width: 220px;
+}
+.见证格 { white-space: nowrap; }
+.层见号 {
+  font-family: "SFMono-Regular", Consolas, "Courier New", monospace;
+  font-size: 12px; color: #7a4a12; background: #fbf0dd;
+  border: 1px solid #ecd9b8; border-radius: 5px; padding: 1px 6px;
+}
+.次 { color: #9aa5b5; }
+.旧代数 { color: var(--锈); }
+.错码b { color: #b3261e; }
+.绿字 { color: #1f7a3d; }
+.徽 {
+  display: inline-block; border-radius: 999px; padding: 2px 10px;
+  font-size: 12px; font-weight: 700; white-space: nowrap;
+}
+.徽有 { background: #e3f2e8; color: #1f7a3d; border: 1px solid #b9dcc2; }
+.徽无 { background: #f6e3e1; color: #b3261e; border: 1px solid #e2b4b4; }
+.徽飞 { background: #fdf0e2; color: #9a4d16; border: 1px solid #ecc9a6; }
+.徽错 { background: #fbecec; color: #b3261e; border: 1px solid #e2b4b4; }
+.详情卡 {
+  margin-top: 14px; border: 1px solid var(--线); border-radius: 10px;
+  padding: 14px; background: linear-gradient(180deg, #fbfcfe 0%, #f5f8fb 100%);
+}
+.详情卡 h3 { margin: 0 0 10px; font-size: 15px; }
+.世代卡 .格 .项 b { font-size: 13px; line-height: 1.45; word-break: break-all; }
+.摘要b { font-family: "SFMono-Regular", Consolas, "Courier New", monospace; font-size: 12px !important; }
+.票折叠 { margin-bottom: 10px; }
+.票折叠 summary { cursor: pointer; font-weight: 700; font-size: 13px; color: var(--次); }
+.票 {
+  display: block; margin: 8px 0 0; padding: 10px 12px; overflow: auto;
+  background: #1e2936; color: #d7e3f2; border-radius: 8px; line-height: 1.6;
+  white-space: pre-wrap; word-break: break-all;
+}
+.下载钮 {
+  display: inline-flex; align-items: center; border: 1px solid var(--线);
+  background: #fff; color: var(--墨); border-radius: 8px; padding: 8px 12px;
+  font: inherit; font-weight: 600; cursor: pointer; text-decoration: none;
+}
+.下载钮:hover { border-color: var(--锈); color: var(--锈); }
+.下载钮.钮禁用 { opacity: 0.5; cursor: not-allowed; pointer-events: none; }
+@media (max-width: 720px) {
+  .世代卡 { padding: 14px 12px; }
+  .世代表 { min-width: 860px; }
+}

@@ -1,9 +1,9 @@
-from app.db import 连接
-from app.modules import 影卷栈
+from app.db import 连接, 预置目录
+from app.modules import 影卷栈, 层叠世代钉
 
 空桩说明 = {
     "快照半截回滚": "空桩待实装",
-    "层叠世代钉": "空桩待实装",
+    "层叠世代钉": "已实装：见证册侧世代钉（F-飞层冻结 / 抽见证漂移整拒）",
     "克隆互斥闸": "空桩待实装",
     "回滚封印写": "空桩待实装",
     "忙点删快照": "空桩待实装",
@@ -30,13 +30,26 @@ def 初始化库() -> None:
     c = 连接()
     try:
         影卷栈.初始化(c)
+        层叠世代钉.初始化(c)
+        # 拉起恢复：见证半写则退升代前水位（幂等，无半写即空转）
+        层叠世代钉.拉起恢复(c)
         for 名, 说明 in 空桩说明.items():
             c.execute(
                 "INSERT OR IGNORE INTO 空桩(名,说明,态) VALUES(?,?,?)",
-                (名, 说明, "空"),
+                (名, 说明, "实装" if 名 == "层叠世代钉" else "空"),
             )
+        # 老库已存在的空桩行同步为实装态
+        c.execute(
+            "UPDATE 空桩 SET 说明=?, 态='实装' WHERE 名='层叠世代钉'",
+            (空桩说明["层叠世代钉"],),
+        )
         if c.execute("SELECT COUNT(*) FROM 卷册").fetchone()[0] == 0:
             影卷栈.演示清台(c)
+            # 交付 seed：cow_epoch_frozen 启动态——卷甲水位 3，F-飞层飞行持「层见」钉 3
+            try:
+                层叠世代钉.载入启动种子(c, "cow_epoch_frozen", 预置目录)
+            except FileNotFoundError:
+                pass
         else:
             c.commit()
     finally:

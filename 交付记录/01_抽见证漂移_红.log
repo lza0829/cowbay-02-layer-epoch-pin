@@ -1,0 +1,25 @@
+
+==================================== ERRORS ====================================
+_____________________ ERROR collecting tests/test_抽见证漂移.py _____________________
+ImportError while importing test module '/workspace/backend/tests/test_抽见证漂移.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.11/importlib/__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+tests/test_抽见证漂移.py:29: in <module>
+    from app.modules.层叠世代钉 import 层见拒绝, 错码_见证空, 错码_字串非法  # noqa: E402
+E   ImportError: cannot import name '层见拒绝' from 'app.modules.层叠世代钉' (/workspace/backend/app/modules/层叠世代钉/__init__.py)
+____________________ ERROR collecting tests/test_飞行层摘要冻结.py ____________________
+ImportError while importing test module '/workspace/backend/tests/test_飞行层摘要冻结.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.11/importlib/__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+tests/test_飞行层摘要冻结.py:33: in <module>
+    from app.modules.层叠世代钉 import 层见拒绝  # noqa: E402
+E   ImportError: cannot import name '层见拒绝' from 'app.modules.层叠世代钉' (/workspace/backend/app/modules/层叠世代钉/__init__.py)
+=========================== short test summary info ============================
+ERROR tests/test_抽见证漂移.py
+ERROR tests/test_飞行层摘要冻结.py
+!!!!!!!!!!!!!!!!!!! Interrupted: 2 errors during collection !!!!!!!!!!!!!!!!!!!!
+2 errors in 5.26s

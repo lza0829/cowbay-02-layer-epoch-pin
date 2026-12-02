@@ -1,0 +1,33 @@
+backend pid=1843 frontend pid=1844 启动 2026-12-02T14:44:57Z
+
+  VITE v5.4.21  ready in 3252 ms
+
+  ➜  Local:   http://127.0.0.1:7600/
+INFO:     Started server process [1843]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:12600 (Press CTRL+C to quit)
+INFO:     127.0.0.1:57798 - "GET /%E5%81%A5%E5%BA%B7 HTTP/1.1" 200 OK
+===== 1) vite 首页 =====
+index HTTP 200, 822 bytes
+/src/main.jsx
+<div id="root"></div>
+===== 2) 新页面模块经 Vite 转换 =====
+COW层叠.jsx HTTP 200, 82696 bytes
+bundle内API路径出现次数: 1
+TRANSFORM_OK
+===== 3) /api 代理 -> 后端状态（真实启动种子 F 钉3）=====
+INFO:     127.0.0.1:38766 - "GET /%E5%B1%82%E5%8F%A0%E4%B8%96%E4%BB%A3/%E7%8A%B6%E6%80%81 HTTP/1.1" 200 OK
+state HTTP 200, 1806 bytes
+F via /api proxy: {'飞行代': 3, '见证有无': '有', '飞行占用': '是', '新代旁注': '新代3｜飞行钉代与水位同代', '世代摘要': 'cow:卷甲:世代3:6c7fd3d0'}
+PROXY_STATE_ASSERT_OK
+===== 4) /api 代理 升代 3→4，审计点 F 停旧代3 =====
+INFO:     127.0.0.1:38768 - "POST /%E5%B1%82%E5%8F%A0%E4%B8%96%E4%BB%A3/%E5%8D%87%E4%BB%A3 HTTP/1.1" 200 OK
+bump HTTP 200
+bump: 3 -> 4 [{'快照号': 'F-飞层', '处置': '停旧代', '世代': 3, '见证号': '层见-F飞层'}]
+PROXY_BUMP_ASSERT_OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [1843]
+PROXY_CHECK_DONE 2026-12-02T14:45:35Z

@@ -1,0 +1,54 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.2, pytest-8.3.4, pluggy-1.7.0 -- /workspace/backend/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /workspace/backend
+configfile: pytest.ini
+plugins: anyio-4.16.0
+collecting ... collected 20 items
+
+tests/test_抽见证漂移.py::test_错码常量固定 PASSED                       [  5%]
+tests/test_抽见证漂移.py::test_抽见证后飞行写跟新代即红_核心 PASSED      [ 10%]
+tests/test_抽见证漂移.py::test_无见证按新代放行_固定错码_HTTP PASSED     [ 15%]
+tests/test_抽见证漂移.py::test_飞行写回包缺见证整拒_HTTP PASSED          [ 20%]
+tests/test_抽见证漂移.py::test_手改世代字串整拒 PASSED                   [ 25%]
+tests/test_抽见证漂移.py::test_手改世代字串整拒_HTTP PASSED              [ 30%]
+tests/test_抽见证漂移.py::test_邻卷世代票禁串本飞行 PASSED               [ 35%]
+tests/test_抽见证漂移.py::test_核证见证无与错码同屏 PASSED               [ 40%]
+tests/test_抽见证漂移.py::test_核证同屏_HTTP PASSED                      [ 45%]
+tests/test_抽见证漂移.py::test_drift夹具可执行断言全绿 PASSED            [ 50%]
+tests/test_抽见证漂移.py::test_抽见证是故障注入_可经HTTP恢复链路重栽 PASSED [ 55%]
+tests/test_飞行层摘要冻结.py::test_assert_飞行层摘要冻结_升代后F停旧代 PASSED [ 60%]
+tests/test_飞行层摘要冻结.py::test_升代只抬后续新打_后续跟新代 PASSED    [ 65%]
+tests/test_飞行层摘要冻结.py::test_核证吐四要素_三册同动 PASSED          [ 70%]
+tests/test_飞行层摘要冻结.py::test_飞行冻结袋十六进制跨检查点跨run不漂 PASSED [ 75%]
+tests/test_飞行层摘要冻结.py::test_飞打交错夹具_各条世代各归各位 PASSED  [ 80%]
+tests/test_飞行层摘要冻结.py::test_升代瞬间抵达_两种次序都钉代正确 PASSED [ 85%]
+tests/test_飞行层摘要冻结.py::test_见证半写回滚_拉起退升代前水位 PASSED  [ 90%]
+tests/test_飞行层摘要冻结.py::test_交付脚本_分袋对拍报告全绿 PASSED      [ 95%]
+tests/test_飞行层摘要冻结.py::test_http_升代后点F飞层行_飞行代列停旧值且样张可按号下载 PASSED [100%]
+
+=============================== warnings summary ===============================
+tests/test_抽见证漂移.py::test_无见证按新代放行_固定错码_HTTP
+  /workspace/backend/.venv/lib/python3.11/site-packages/starlette/testclient.py:40: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = typing.Callable[[], typing.ContextManager[anyio.abc.BlockingPortal]]
+
+tests/test_抽见证漂移.py::test_无见证按新代放行_固定错码_HTTP
+  /workspace/backend/app/main.py:11: DeprecationWarning: 
+          on_event is deprecated, use lifespan event handlers instead.
+  
+          Read more about it in the
+          [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+          
+    @app.on_event("startup")
+
+tests/test_抽见证漂移.py::test_无见证按新代放行_固定错码_HTTP
+  /workspace/backend/.venv/lib/python3.11/site-packages/fastapi/applications.py:4495: DeprecationWarning: 
+          on_event is deprecated, use lifespan event handlers instead.
+  
+          Read more about it in the
+          [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+          
+    return self.router.on_event(event_type)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================= 20 passed, 3 warnings in 22.78s ========================

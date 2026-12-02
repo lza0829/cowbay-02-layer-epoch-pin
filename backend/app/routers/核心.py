@@ -3,8 +3,10 @@ from pydantic import BaseModel
 
 from app.db import 连接
 from app.modules import 影卷栈
+from app.routers.层叠世代 import api as 层叠世代路由
 
 api = APIRouter()
+api.include_router(层叠世代路由)
 
 
 def 行(r):

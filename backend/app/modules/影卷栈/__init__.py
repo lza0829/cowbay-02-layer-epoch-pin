@@ -77,6 +77,9 @@ def 演示清台(c) -> dict:
     初始化(c)
     for t in ("删账", "回滚点", "克隆册", "cow层叠", "快照簿", "卷册"):
         c.execute(f"DELETE FROM {t}")
+    # 层叠世代钉账表与主链同清（惰性导入避免模块环）
+    from app.modules import 层叠世代钉
+    层叠世代钉.清台(c)
     ts = 现在()
     c.execute(
         "INSERT INTO 卷册(卷号,名,态,父快照,入册时) VALUES(?,?,?,?,?)",
